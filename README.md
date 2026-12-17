@@ -181,3 +181,8 @@ Zenzaro, S., Boschetti, F. and Del Grosso, A. M. 2025. "Making digital scholarly
 ## Author
 
 Mattia Nicolini, Digital Humanities (*Informatica Umanistica*), University of Pisa.
+
+## Supervisor
+
+Angelo Mario Del Grosso, Cnr-Istituto di Linguistica Computazionale “Antonio Zampolli” (CNR-ILC), Pisa
+
