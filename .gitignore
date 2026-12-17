@@ -1,0 +1,19 @@
+# Dipendenze e output di build
+node_modules/
+dist/
+target/
+build/
+
+# Artefatti (vanno nelle Release, non nel codice)
+*.jar
+*.xar
+
+# Librerie di eXist-db necessarie solo per compilare
+backend/java/exist-lib/
+
+# File di sistema ed editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
