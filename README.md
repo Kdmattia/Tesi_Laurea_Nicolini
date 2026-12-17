@@ -178,10 +178,6 @@ The component itself is documented with JSDoc in the style of the `pb-components
 
 Zenzaro, S., Boschetti, F. and Del Grosso, A. M. 2025. "Making digital scholarly editions based on Domain Specific Languages." In *Digital editing and publishing in the twenty-first century*. Scottish Universities Press.
 
-## License
-
-This project is released under the [MIT License](LICENSE).
-
 ## Author
 
 Mattia Nicolini, Digital Humanities (*Informatica Umanistica*), University of Pisa.
